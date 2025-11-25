@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect, createContext } from 'react';
 import '@/App.css';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import axios from 'axios';
@@ -18,7 +18,7 @@ export const API = `${BACKEND_URL}/api`;
 
 axios.defaults.withCredentials = true;
 
-export const AuthContext = React.createContext();
+export const AuthContext = createContext();
 
 function App() {
   const [user, setUser] = useState(null);
