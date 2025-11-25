@@ -82,5 +82,4 @@ function App() {
   );
 }
 
-const React = require('react');
 export default App;
